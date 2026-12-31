@@ -1,0 +1,25 @@
+{
+  "name": "agent-context-optimizer",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI toolkit, AI Agent Skills, and token-saving workflows for Claude Code, Cursor, Gemini CLI, and Codex.",
+  "type": "module",
+  "bin": {
+    "repo-map": "./scripts/repo-map.mjs",
+    "token-budget": "./scripts/token-budget.mjs"
+  },
+  "scripts": {
+    "repo-map": "node scripts/repo-map.mjs",
+    "token-budget": "node scripts/token-budget.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "token-optimization",
+    "context-window",
+    "claude-code",
+    "cursor",
+    "gemini-cli",
+    "workflow-automation"
+  ],
+  "author": "Alton Sajib Halder (https://bizaipro.com/)",
+  "license": "MIT"
+}
